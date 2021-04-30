@@ -20,4 +20,5 @@ Conv2D(32, (5,5), padding="valid", input_shape=(28,28,1), activation="relu")
 ***
 필터 수 : 만약에 필터수가 1이면 하나의 층만 사용하겠다는 의미 즉 가중치를 바꿔서 한번 더 돌린다는 의미
 ***
+[컨볼루션 신경망 레이어](https://tykimos.github.io/2017/01/27/CNN_Layer_Talk/)
 
